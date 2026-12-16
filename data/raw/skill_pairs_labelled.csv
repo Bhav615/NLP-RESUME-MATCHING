@@ -1,0 +1,224 @@
+mention,skill,label,note
+Python,python,1,exact
+Python3,python,1,version suffix
+python 3.8,python,1,version number
+Py,python,1,abbreviation
+Pyhton,python,1,typo (transposition)
+Pythn,python,1,typo (missing letter)
+PyTorch,python,0,different library (deep learning framework)
+Jython,python,0,different language implementation
+scikit-learn,scikit-learn,1,exact
+sklearn,scikit-learn,1,abbreviation (import name)
+Scikit Learn,scikit-learn,1,spacing variant
+scikitlearn,scikit-learn,1,joined
+sci-kit learn,scikit-learn,1,hyphen variant
+SQL,sql,1,exact
+MySQL,sql,1,MySQL is a SQL database -> evidence of SQL
+PostgreSQL,sql,1,SQL dialect
+Postgres,sql,1,short name of PostgreSQL
+T-SQL,sql,1,Microsoft SQL dialect
+PL/SQL,sql,1,Oracle SQL dialect
+MS SQL Server,sql,1,product name
+NoSQL,sql,0,non-relational databases - opposite of SQL
+SQL,mysql,0,knowing SQL does not mean knowing MySQL specifically
+SQLite,sql,1,SQL database (variant not in lexicon)
+Java,java,1,exact
+Java EE,java,1,Java edition
+J2EE,java,1,old Java enterprise name
+JavaScript,java,0,different language despite the name
+Java,javascript,0,different language
+JavaScript,javascript,1,exact
+Javascript,javascript,1,case variant
+JS,javascript,1,abbreviation
+jQuery,javascript,1,JavaScript library
+Java Script,javascript,1,spacing variant
+Javscript,javascript,1,typo
+TypeScript,javascript,0,different language (superset)
+C#,csharp,1,symbol form
+C Sharp,csharp,1,spelled out
+C++,csharp,0,different language
+C++,cplusplus,1,symbol form
+.NET,dotnet,1,symbol form
+ASP.NET,dotnet,1,web framework of .NET
+Node.js,nodejs,1,exact
+NodeJS,nodejs,1,joined
+React,react,1,exact
+ReactJS,react,1,suffix variant
+React Native,react,1,React for mobile
+Redux,react,0,state library; not React itself
+Angular,react,0,different framework
+AngularJS,angular,1,old name
+HTML5,html,1,version
+XHTML,html,1,variant
+CSS3,css,1,version
+Excel,excel,1,exact
+MS Excel,excel,1,product name
+Microsoft Excel,excel,1,full name
+Excellent,excel,0,adjective not the software
+Excel VBA,vba,1,VBA in Excel
+Power BI,power bi,1,exact
+PowerBI,power bi,1,joined
+Tableau,power bi,0,different BI tool
+Amazon Web Services,aws,1,full name
+AWS,aws,1,abbreviation
+Azure,aws,0,different cloud provider
+Microsoft Azure,azure,1,full name
+Docker,docker,1,exact
+Kubernetes,kubernetes,1,exact
+K8s,kubernetes,1,abbreviation
+GitHub,git,1,Git hosting
+Jira,java,0,similar string different tool
+Linux,linux,1,exact
+Unix,linux,1,close family (accepted)
+Ubuntu,linux,1,Linux distribution
+Salesforce,crm,1,Salesforce is a CRM
+Salesforce,sales forecasting,0,product name not a skill
+Sales,salesforce,0,generic word vs product
+HubSpot,crm,1,CRM product
+CRM,salesforce,0,generic CRM does not mean Salesforce
+Payroll,payroll,1,exact
+payroll processing,payroll,1,phrase
+ADP,payroll,1,payroll software
+Paychex,payroll,1,payroll software
+Payrol,payroll,1,typo
+recruitment,recruiting,1,noun form
+Talent Acquisition,recruiting,1,synonym
+Recruiter,recruiting,1,job title implies the skill
+Onboarding,onboarding,1,exact
+On-boarding,onboarding,1,hyphen variant
+Workday,hris,1,HRIS product
+SuccessFactors,hris,1,HRIS product
+Financial Modelling,financial modeling,1,British spelling
+financial models,financial modeling,1,plural form
+Forecasting,forecasting,1,exact
+Budgeting,budgeting,1,exact
+budget,budgeting,1,noun form
+GAAP,gaap,1,exact
+US GAAP,gaap,1,variant
+IFRS,gaap,0,different accounting standard
+Accounts Payable,accounts payable,1,exact
+A/P,accounts payable,1,abbreviation
+Accounts Receivable,accounts payable,0,opposite function
+QuickBooks,quickbooks,1,exact
+Quick Books,quickbooks,1,spacing variant
+Registered Nurse,registered nurse,1,exact
+RN,registered nurse,1,abbreviation
+Nursing,registered nurse,1,field implies role
+Nurse Practitioner,registered nurse,0,different (advanced) role
+BLS,bls,1,exact
+CPR,bls,1,CPR is core of BLS certification
+ACLS,bls,0,different certification
+EHR,ehr,1,exact
+EMR,ehr,1,equivalent term
+Epic,ehr,1,EHR system
+Cerner,ehr,1,EHR system
+Phlebotomy,phlebotomy,1,exact
+Lesson Plans,lesson planning,1,noun form
+lesson plan,lesson planning,1,singular
+Classroom Management,classroom management,1,exact
+Curriculum,curriculum development,1,core term
+ESL,esl,1,exact
+TESOL,esl,1,ESL teaching certificate
+Special Education,special education,1,exact
+IEP,special education,1,individual education plan
+Photoshop,photoshop,1,exact
+Adobe Photoshop,photoshop,1,full name
+Photshop,photoshop,1,typo
+Lightroom,photoshop,0,different Adobe product
+Illustrator,illustrator,1,exact
+Adobe Illustrator,illustrator,1,full name
+InDesign,indesign,1,exact
+In Design,indesign,1,spacing variant
+Figma,figma,1,exact
+UX,ux design,1,abbreviation
+User Experience,ux design,1,spelled out
+UI,ux design,0,UI and UX are related but different
+Wireframes,wireframing,1,noun form
+AutoCAD,autocad,1,exact
+Auto CAD,autocad,1,spacing variant
+Autocad 2018,autocad,1,version
+AutoCAD,cad,1,AutoCAD is a CAD tool
+SolidWorks,solidworks,1,exact
+Solid Works,solidworks,1,spacing variant
+SolidWorks,autocad,0,different CAD tool
+ANSYS,fea,1,FEA software
+Six Sigma,six sigma,1,exact
+Lean Six Sigma,six sigma,1,variant
+Green Belt,six sigma,1,Six Sigma certification level
+Lean,six sigma,0,related but different method
+MS Project,ms project,1,exact
+Microsoft Project,ms project,1,full name
+Project Manager,project management,1,role implies skill
+negotiation,negotiation,1,exact
+Negotiating,negotiation,1,verb form
+Negotiator,negotiation,1,role noun
+Cold Calling,cold calling,1,exact
+cold calls,cold calling,1,noun form
+Lead Generation,lead generation,1,exact
+B2B,b2b sales,1,abbreviation
+B2C,b2b sales,0,different market (consumers)
+Account Manager,account management,1,role implies skill
+Customer Service,customer service,1,exact
+Customer Support,customer service,1,synonym
+Business Development,business development,1,exact
+SAS,sas,1,exact
+SASS,sas,0,CSS preprocessor not the statistics tool
+Communication skills,communication,1,phrase
+GitLab,git,1,Git hosting
+pandas,python,1,pandas is a Python library -> evidence of Python
+Python,pandas,0,knowing Python does not imply pandas
+Spark,spss,0,similar string different tool
+SPSS,sas,0,different statistics package
+Visio,vba,0,different tool
+Agile,angular,0,similar string different concept
+Cisco,crm,0,different domain
+CAD,catia,0,generic CAD does not imply CATIA
+Revit,rest api,0,similar string different tool
+Scrum,agile,1,agile framework
+Kanban,agile,1,agile method
+Auditor,audit,1,role implies skill
+Accounting,accounts payable,0,broader field not this function
+Accountant,audit,0,role does not imply auditing
+Finance,fpa,0,generic field
+Financial Planning,fpa,1,FP&A
+FP&A,fpa,1,abbreviation
+CFA,cpa,0,different certification
+CPA,cfa,0,different certification
+CPA,cpa,1,exact
+Nurse,registered nurse,1,role noun
+Nursing Assistant,registered nurse,0,CNA is a different role
+Medical Assistant,registered nurse,0,different role
+IV,iv therapy,1,abbreviation
+Vitals,vital signs,1,short form
+Tutor,tutoring,1,role noun
+Teacher,tutoring,0,different role
+Teaching Assistant,lesson planning,0,does not imply lesson planning
+Kindergarten,early childhood education,1,setting implies field
+Grading,student assessment,1,assessment activity
+Risk Assessment,student assessment,0,different kind of assessment
+Topography,typography,0,similar string different field
+Illustration,illustrator,0,drawing skill vs Adobe software
+Prototype,prototyping,1,noun form
+Layout,layout design,1,core term
+Wedding,welding,0,similar string (event planning)
+Welding,welding,1,exact
+Machine Learning,machining,0,different field
+Machine Learning,machine learning,1,exact
+ML,machine learning,1,abbreviation
+Clothing,closing,0,similar string (apparel)
+Leadership,lead generation,0,different skill
+Leads,lead generation,1,short form
+Leader,leadership,1,noun form
+Sales Forecast,sales forecasting,1,noun form
+Customer Care,customer service,1,synonym (not in lexicon)
+Communicator,communication,1,noun form
+Team player,teamwork,1,synonym
+Timekeeping,time management,0,different (payroll term)
+Marketing,machining,0,similar suffix
+Training,tutoring,0,generic
+Account,accounts payable,0,generic word
+Billing,accounts receivable,1,AR activity
+Ledger,general ledger,1,short form
+Banking,b2b sales,0,different
+Lean Manufacturing,lean manufacturing,1,exact
+Kaizen,lean manufacturing,1,lean method

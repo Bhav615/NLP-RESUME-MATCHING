@@ -1,0 +1,9 @@
+TF-IDF vocabulary: 12658 terms (min_df=2, max_df=0.9). JD tokens not in TF-IDF vocabulary: 5.47%
+cbow_d100_w3: vocab=15634  OOV rate val CVs=2.56%  JDs=1.03%
+cbow_d100_w8: vocab=15634  OOV rate val CVs=2.56%  JDs=1.03%
+cbow_d300_w3: vocab=15634  OOV rate val CVs=2.56%  JDs=1.03%
+cbow_d300_w8: vocab=15634  OOV rate val CVs=2.56%  JDs=1.03%
+skipgram_d100_w3: vocab=15634  OOV rate val CVs=2.56%  JDs=1.03%
+skipgram_d100_w8: vocab=15634  OOV rate val CVs=2.56%  JDs=1.03%
+skipgram_d300_w3: vocab=15634  OOV rate val CVs=2.56%  JDs=1.03%
+skipgram_d300_w8: vocab=15634  OOV rate val CVs=2.56%  JDs=1.03%

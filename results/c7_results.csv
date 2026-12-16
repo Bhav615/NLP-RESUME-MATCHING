@@ -1,0 +1,9 @@
+setting,classifier,representation,params,val_macroF1,test_accuracy,test_macroF1
+seen phrasing (random split),SVM (scratch),TF-IDF (1-2 grams),"eta=0.1, lambda=0.0",0.7717391304347826,0.7971014492753623,0.787037037037037
+seen phrasing (random split),NN (MLP),TF-IDF (1-2 grams),best epoch 11,0.8722222222222222,0.8260869565217391,0.8174603174603174
+seen phrasing (random split),SVM (scratch),word2vec mean (skipgram_d300_w8),"eta=0.01, lambda=0.0",0.7918103448275862,0.6811594202898551,0.6778438030560272
+seen phrasing (random split),NN (MLP),word2vec mean (skipgram_d300_w8),best epoch 62,0.7943132309103417,0.7681159420289855,0.7531305903398926
+unseen phrasing (pool B test),SVM (scratch),TF-IDF (1-2 grams),"eta=0.1, lambda=0.0",0.7927092987333951,0.5163934426229508,0.4782167451975353
+unseen phrasing (pool B test),NN (MLP),TF-IDF (1-2 grams),best epoch 19,0.851219512195122,0.4344262295081967,0.4334746618211185
+unseen phrasing (pool B test),SVM (scratch),word2vec mean (skipgram_d300_w8),"eta=0.1, lambda=0.001",0.7595720720720721,0.47540983606557374,0.4752688172043011
+unseen phrasing (pool B test),NN (MLP),word2vec mean (skipgram_d300_w8),best epoch 3,0.7100922560805143,0.4344262295081967,0.42574527593969574

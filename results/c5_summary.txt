@@ -1,0 +1,19 @@
+Best on validation: eta=0.01, lambda=0.0, epochs=15 (val F1=0.445)
+eta too high (1.0)  : final train loss=2.503, final val F1=0.290
+eta chosen (0.01)   : final train loss=0.256, final val F1=0.406
+eta too low (1e-5)  : final train loss=0.653, final val F1=0.168
+λ=0 (none)        : train F1=0.439, val F1=0.406, gap=+0.033, ||w||=2.18
+λ=0.0 (chosen)    : train F1=0.439, val F1=0.406, gap=+0.033, ||w||=2.18
+λ=1 (strong)      : train F1=0.341, val F1=0.334, gap=+0.006, ||w||=0.43
+Largest weights of scratch SVM: cos_tfidf=+0.661, w2v_prod_236=-0.266, w2v_prod_232=+0.224, w2v_prod_283=+0.209, w2v_prod_252=+0.208, w2v_prod_173=+0.205, w2v_prod_280=+0.200, w2v_prod_295=-0.194
+
+L2: non-zero weights = 304 / 304 (0.0% exactly zero)
+L1: non-zero weights = 260 / 304 (14.5% exactly zero)
+L1 keeps scalar features: [np.str_('cos_tfidf'), np.str_('skill_score'), np.str_('n_matched_div10')]
+L1 largest weights: w2v_prod_236=-0.346, cos_tfidf=+0.333, w2v_prod_219=+0.323, w2v_prod_239=+0.303, w2v_prod_39=+0.266
+
+                        model  accuracy  precision   recall       F1  macro_F1  avg_precision  train_sec
+             SVM from scratch  0.904155   0.308483 0.875912 0.456274  0.701860       0.594500   0.700764
+  sklearn LinearSVC (L2, C=1)  0.885724   0.269231 0.868613 0.411054  0.673888       0.577702  24.157300
+sklearn LinearSVC L2 (C=0.05)  0.898458   0.291457 0.846715 0.433645  0.688937       0.607109   2.860103
+sklearn LinearSVC L1 (C=0.05)  0.900469   0.298995 0.868613 0.444860  0.695097       0.615119  72.007598

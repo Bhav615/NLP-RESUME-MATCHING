@@ -1,0 +1,38 @@
+Job title: Mechanical Project Engineer
+
+About the role:
+We are looking for a Mechanical Project Engineer to support the design, testing and delivery of mechanical systems and equipment. You will take projects from concept to production, working with manufacturing, quality and suppliers to deliver on time, on budget and to specification.
+
+Responsibilities:
+- Design mechanical components and assemblies using CAD software
+- Prepare technical drawings, specifications and bills of materials
+- Perform engineering calculations, tolerance analysis and finite element analysis (FEA)
+- Plan and run prototype tests and analyse the results
+- Manage project schedules, budgets and technical risks
+- Work with manufacturing and suppliers to solve production issues
+- Ensure designs meet safety standards, quality requirements and regulations
+- Lead root cause analysis and continuous improvement activities
+
+Required skills:
+- AutoCAD and SolidWorks (or CATIA)
+- Mechanical design and technical drawing
+- Engineering calculations and FEA tools such as ANSYS
+- Project management and scheduling
+- Knowledge of manufacturing processes such as machining, welding and injection moulding
+- Quality tools: root cause analysis, FMEA and Six Sigma methods
+- Microsoft Excel and MS Project
+- Strong problem-solving and teamwork skills
+
+Nice to have:
+- Professional Engineer (PE) licence or equivalent
+- Lean manufacturing or Six Sigma Green Belt certification
+- Experience with MATLAB or Python for engineering analysis
+- Knowledge of ISO 9001 quality management
+
+Education / experience:
+- Bachelor's degree in Mechanical Engineering or a related engineering discipline
+- At least 3 years of experience in product design, project engineering or manufacturing engineering
+- Experience working with cross-functional teams and external suppliers
+
+What we offer:
+Challenging technical projects, modern engineering tools, a structured training programme, flexible working hours and good opportunities to grow into senior engineering or project management roles.

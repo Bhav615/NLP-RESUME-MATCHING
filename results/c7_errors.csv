@@ -1,0 +1,60 @@
+text,label,pred,has_negation,is_mixed
+"In my experience, uploading my CV was friendly and professional, but the recruiter who reached out to me left a bad impression of the company. Applied last spring.",0,1,0,1
+"In my experience, although my first call with the recruiter left a bad impression of the company, the offer stage felt warm and encouraging. Applied last spring.",1,0,0,1
+"In my experience, the application form was friendly and professional, but the personality test was rude and dismissive. This was for a junior role.",0,1,0,1
+"To be fair, my first call with the recruiter gave me a great impression of the company. Applied last spring.",1,0,0,0
+"In my experience, the offer stage was rude and dismissive. That is my experience.",0,1,0,0
+"Honestly, the scheduling was rude and dismissive. Applied last spring.",0,1,0,0
+"To be fair, the take-home assignment was rude and dismissive. This was for a junior role.",0,1,0,0
+"Overall, the personality test exceeded my expectations, but the case study task was rude and dismissive. Applied for a remote position.",0,1,0,1
+"To be fair, the final round was frustrating from start to finish. Just sharing for other applicants.",0,1,0,0
+"I have to say the panel interview was frustrating from start to finish, but my first call with the recruiter felt warm and encouraging. This was for a junior role.",1,0,0,1
+The talent acquisition team was frustrating from start to finish. Hope this is useful.,0,1,0,0
+"To be fair, the online assessment was friendly and professional. Just sharing for other applicants.",1,0,0,0
+The onboarding exceeded my expectations. Applied last spring.,1,0,0,0
+I have to say the rejection call was genuinely enjoyable.,1,0,0,0
+The application form felt cold and arrogant. Applied for a remote position.,0,1,0,0
+"Honestly, the offer stage felt warm and encouraging. That is my experience.",1,0,0,0
+"I have to say although the contract negotiation left a bad impression of the company, applying through the website was friendly and professional. This was for a junior role.",1,0,0,1
+"To be fair, the online application did not respect my time. Just sharing for other applicants.",0,1,1,0
+I have to say the case study task was not well organised. Just sharing for other applicants.,0,1,1,0
+"From my side, although the final round gave me a great impression of the company, the take-home assignment felt cold and arrogant. Applied for a remote position.",0,1,0,1
+"My first call with the recruiter was frustrating from start to finish, but the communication was genuinely enjoyable.",1,0,0,1
+"To be fair, the HR contact never felt rushed. Applied last spring.",1,0,1,0
+"The personality test gave me a great impression of the company, but the interview left a bad impression of the company.",0,1,0,1
+"From my side, the personality test felt cold and arrogant.",0,1,0,0
+"Although the online assessment was rude and dismissive, the panel interview was friendly and professional. Just sharing for other applicants.",1,0,0,1
+"Overall, the interview felt cold and arrogant, but the offer stage was friendly and professional. Applied last spring.",1,0,0,1
+"Uploading my CV felt warm and encouraging, but the communication felt cold and arrogant. Just sharing for other applicants.",0,1,0,1
+"In my experience, the follow-up emails was frustrating from start to finish. Just sharing for other applicants.",0,1,0,0
+The take-home assignment was a huge disappointment. Applied for a remote position.,0,1,0,0
+"From my side, the salary discussion gave me a great impression of the company.",1,0,0,0
+"To be fair, the rejection call exceeded my expectations. That is my experience.",1,0,0,0
+"To be fair, although the online application was a huge disappointment, the talent acquisition team was friendly and professional. Applied last spring.",1,0,0,1
+"In my experience, the video interview was a huge disappointment. That is my experience.",0,1,0,0
+"From my side, the updates during the process was frustrating from start to finish. Just sharing for other applicants.",0,1,0,0
+"Overall, the onboarding never felt rushed. Just sharing for other applicants.",1,0,1,0
+"To be fair, although the response time gave me a great impression of the company, the coding test left a bad impression of the company. Just sharing for other applicants.",0,1,0,1
+"From my side, the response time felt cold and arrogant. Applied for a remote position.",0,1,0,0
+"Overall, the HR contact gave me a great impression of the company. This was for a junior role.",1,0,0,0
+"To be fair, the talent acquisition team left a bad impression of the company. Applied for a remote position.",0,1,0,0
+"Overall, the response time was rude and dismissive. Just sharing for other applicants.",0,1,0,0
+"Honestly, the salary discussion felt warm and encouraging.",1,0,0,0
+"Overall, the salary discussion was genuinely enjoyable. This was for a junior role.",1,0,0,0
+"To be fair, the video interview did not respect my time. Applied for a remote position.",0,1,1,0
+I have to say the recruiter who reached out to me never felt rushed. Applied last spring.,1,0,1,0
+"In my experience, the scheduling was a huge disappointment. This was for a junior role.",0,1,0,0
+"Overall, my first call with the recruiter was not well organised.",0,1,1,0
+"To be fair, the take-home assignment felt cold and arrogant. This was for a junior role.",0,1,0,0
+"To be fair, the personality test was rude and dismissive. Hope this is useful.",0,1,0,0
+"Honestly, although applying through the website was a huge disappointment, applying through the website gave me a great impression of the company. Applied for a remote position.",1,0,0,1
+I have to say the recruiter was not stressful at all. Applied last spring.,1,0,1,0
+Applying through the website never felt rushed. Applied for a remote position.,1,0,1,0
+"Honestly, applying through the website was genuinely enjoyable. Hope this is useful.",1,0,0,0
+"Overall, the application form felt cold and arrogant. Hope this is useful.",0,1,0,0
+"Honestly, the final round was frustrating from start to finish. This was for a junior role.",0,1,0,0
+"To be fair, the interview was genuinely enjoyable. This was for a junior role.",1,0,0,0
+"To be fair, the take-home assignment left a bad impression of the company. That is my experience.",0,1,0,0
+"In my experience, uploading my CV was frustrating from start to finish. Applied for a remote position.",0,1,0,0
+"Honestly, the recruiter who reached out to me felt cold and arrogant.",0,1,0,0
+"From my side, the follow-up emails felt cold and arrogant. Applied last spring.",0,1,0,0

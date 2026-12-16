@@ -1,0 +1,42 @@
+Raw CVs: 2484
+After dropping empty/very short CVs (<20 words): 2483
+After dropping exact duplicates: 2481
+PII removed: {'email': 36, 'url': 186, 'phone': 873}
+
+Final CVs: 2481 in 24 categories
+CVs in the 8 target families: 905
+Tokens per CV (after cleaning): mean=548, median=511, min=55, max=3423
+Total tokens: 1360804
+Vocabulary size (unique lemmas): 32345
+Vocabulary size with frequency >= 2: 18565
+Section detection rate (non-empty): skills=97.9%, experience=99.4%, education=97.7%
+Top 20 lemmas: management, customer, service, work, sales, skill, business, project, system, team, client, manage, new, experience, include, process, maintain, develop, development, provide
+
+JDs: it_data_engineer=190 tokens (skills section: 47 tokens), hr=179 tokens (skills section: 47 tokens), finance=185 tokens (skills section: 60 tokens), healthcare=182 tokens (skills section: 50 tokens), teacher=178 tokens (skills section: 54 tokens), designer=184 tokens (skills section: 51 tokens), engineering=189 tokens (skills section: 59 tokens), sales=175 tokens (skills section: 51 tokens)
+
+CVs per category:
+category
+INFORMATION-TECHNOLOGY    120
+BUSINESS-DEVELOPMENT      119
+ADVOCATE                  118
+CHEF                      118
+ENGINEERING               118
+ACCOUNTANT                118
+FITNESS                   117
+FINANCE                   117
+SALES                     116
+AVIATION                  116
+HEALTHCARE                115
+CONSULTANT                115
+BANKING                   115
+CONSTRUCTION              112
+PUBLIC-RELATIONS          111
+HR                        110
+DESIGNER                  107
+ARTS                      103
+TEACHER                   102
+APPAREL                    97
+DIGITAL-MEDIA              96
+AGRICULTURE                63
+AUTOMOBILE                 36
+BPO                        22

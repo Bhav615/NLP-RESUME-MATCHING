@@ -1,0 +1,55 @@
+Hand-labelled skill pairs: 223 (positives=167, negatives=56); dev=111, test=112 (random 50/50, seed 42)
+Thresholds tuned on dev: Levenshtein-only t=0.7, Jaccard-only t=0.5, final fuzzy fallback t_lev=0.7, t_jac=0.5
+
+Matcher                      | split | Precision | Recall |   F1  | TP | FP | FN
+Levenshtein ratio only       | test  |   0.933   | 0.897  | 0.915 | 70 |  5 |  8
+Levenshtein ratio only       | all   |   0.962   | 0.904  | 0.932 | 151 |  6 | 16
+Char-trigram Jaccard only    | test  |   0.972   | 0.885  | 0.926 | 69 |  2 |  9
+Char-trigram Jaccard only    | all   |   0.968   | 0.892  | 0.928 | 149 |  5 | 18
+Final (lexicon+implies+fuzzy)| test  |   0.973   | 0.923  | 0.947 | 72 |  2 |  6
+Final (lexicon+implies+fuzzy)| all   |   0.981   | 0.946  | 0.963 | 158 |  3 |  9
+
+Errors of the FINAL matcher (all pairs):
+          mention              skill  label          error  lev  jaccard
+           Pyhton             python      1 false negative 0.67     0.27
+            Pythn             python      1 false negative 0.83     0.44
+           SQLite                sql      1 false negative 0.50     0.38
+          ASP.NET             dotnet      1 false negative 0.43     0.15
+           pandas             python      1 false negative 0.17     0.08
+            Nurse   registered nurse      1 false negative 0.31     0.28
+Nursing Assistant   registered nurse      0 false positive 0.06     0.13
+  Risk Assessment student assessment      0 false positive 0.61     0.43
+       Topography         typography      0 false positive 0.90     0.57
+           Leader         leadership      1 false negative 0.60     0.50
+    Customer Care   customer service      1 false negative 0.69     0.41
+           Ledger     general ledger      1 false negative 0.43     0.38
+
+Examples of errors of the single-measure matchers:
+  Levenshtein ratio only:
+     'Pyhton' vs 'python' -> false negative (lev=0.67, jaccard=0.27)
+     'Jython' vs 'python' -> false positive (lev=0.83, jaccard=0.4)
+     'MySQL' vs 'sql' -> false negative (lev=0.6, jaccard=0.25)
+     'PostgreSQL' vs 'sql' -> false negative (lev=0.3, jaccard=0.15)
+     'Postgres' vs 'sql' -> false negative (lev=0.12, jaccard=0.0)
+     'PL/SQL' vs 'sql' -> false negative (lev=0.6, jaccard=0.25)
+  Char-trigram Jaccard only:
+     'Pyhton' vs 'python' -> false negative (lev=0.67, jaccard=0.27)
+     'Pythn' vs 'python' -> false negative (lev=0.83, jaccard=0.44)
+     'sci-kit learn' vs 'scikit-learn' -> false negative (lev=0.85, jaccard=0.44)
+     'MySQL' vs 'sql' -> false negative (lev=0.6, jaccard=0.25)
+     'PostgreSQL' vs 'sql' -> false negative (lev=0.3, jaccard=0.15)
+     'Postgres' vs 'sql' -> false negative (lev=0.12, jaccard=0.0)
+
+Lexicon: 165 canonical skills, 412 aliases, 14 implication rules
+Skills extracted per JD (from 'Required skills' + 'Nice to have'):
+  it_data_engineer   (24): aws, azure, data analysis, data warehousing, docker, etl, git, java, javascript, linux, machine learning, mysql, nodejs, numpy, pandas, postgresql, power bi, python, react, rest api, scikit-learn, spark, sql, tableau
+  hr                 (13): benefits administration, communication, conflict resolution, employee relations, excel, hris, labor law, ms office, onboarding, payroll, performance management, recruiting, sap
+  finance            (19): budgeting, cfa, communication, cpa, data analysis, excel, financial modeling, financial reporting, financial statements, forecasting, fpa, gaap, ifrs, power bi, sap, sql, tableau, variance analysis, vba
+  healthcare         (13): acls, bls, care planning, communication, ehr, infection control, iv therapy, medication administration, phlebotomy, registered nurse, student assessment, teamwork, wound care
+  teacher            (11): classroom management, communication, curriculum development, differentiated instruction, early childhood education, educational technology, esl, lesson planning, safeguarding, special education, student assessment
+  designer           (19): adobe creative suite, after effects, branding, css, figma, html, illustration, illustrator, indesign, layout design, photography, photoshop, problem solving, prototyping, sketch, typography, ui design, ux design, wireframing
+  engineering        (21): autocad, cad, catia, excel, fea, fmea, iso 9001, lean manufacturing, machining, matlab, mechanical design, ms project, problem solving, project management, python, root cause analysis, six sigma, solidworks, teamwork, technical drawing, welding
+  sales              (13): account management, b2b sales, closing, communication, crm, excel, lead generation, ms office, negotiation, pipeline management, prospecting, sales forecasting, salesforce
+Skills per CV: mean=11.5, median=11, CVs with 0 skills=5
+Fuzzy (non-exact) matches used in the corpus: 403 distinct strings, e.g. 'communications'->communication, 'audited'->audit, 'audits'->audit, 'benefit'->benefits administration, 'recruiter'->recruiting, 'benefit administration'->benefits administration, 'communicated'->communication, 'recruit'->recruiting, 'vision'->visio, 'leaders'->leadership, 'communicate'->communication, 'negotiated'->negotiation, 'interviewed'->interviewing, 'employee benefit'->benefits administration, 'employee relation'->employee relations, 'performance review'->performance management, 'excels'->excel, 'evaluation'->valuation, 'recruited'->recruiting, 'employment laws'->labor law, 'negotiate'->negotiation, 'problem solve'->problem solving, 'interview'->interviewing, 'negotiates'->negotiation, 'network'->networking
+Mean skill score: relevant pairs = 0.256, non-relevant pairs = 0.107

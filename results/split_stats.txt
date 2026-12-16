@@ -1,0 +1,27 @@
+Seed: 42
+Split strategy: by candidate (cv_id), stratified by category, 70%/15%/15%
+
+CVs per split:
+split
+train    1736
+val       372
+test      373
+
+Total pairs: 19848  (8 JDs x 2481 CVs)
+
+Pairs and class balance per split:
+  train:  13888 pairs, positives =   633 (4.56%), negatives =  13255
+  val  :   2976 pairs, positives =   135 (4.54%), negatives =   2841
+  test :   2984 pairs, positives =   137 (4.59%), negatives =   2847
+
+Positive CVs per JD (test split = relevant documents for ranking):
+  it_data_engineer   train= 84  val= 18  test= 18
+  hr                 train= 77  val= 17  test= 16
+  finance            train= 82  val= 17  test= 18
+  healthcare         train= 80  val= 17  test= 18
+  teacher            train= 71  val= 16  test= 15
+  designer           train= 75  val= 16  test= 16
+  engineering        train= 83  val= 17  test= 18
+  sales              train= 81  val= 17  test= 18
+
+Leakage check passed: no candidate appears in more than one split.

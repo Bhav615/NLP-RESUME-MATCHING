@@ -1,0 +1,37 @@
+Job title: Data Engineer (Python / SQL)
+
+About the role:
+We are looking for a Data Engineer to design, build and maintain the data pipelines that power our analytics and machine learning products. You will join an agile team of data scientists and software developers and take ownership of how data flows from source systems into our data warehouse and models.
+
+Responsibilities:
+- Design, build and maintain ETL pipelines in Python3 and SQL
+- Develop, tune and maintain relational databases (MySQL, PostgreSQL)
+- Prepare training data and help deploy machine learning models built with scikit-learn
+- Build REST APIs and internal tools, and support the JavaScript front-end team
+- Automate and schedule workflows with Airflow on Linux servers
+- Monitor data quality, write unit tests and fix pipeline failures
+- Document data models, pipelines and processes for the wider team
+
+Required skills:
+- Python (pandas, NumPy) and strong SQL
+- ETL development and data warehousing concepts
+- Relational databases such as MySQL or PostgreSQL
+- Git, Linux and Docker
+- scikit-learn or similar machine learning libraries
+- REST API development
+- Cloud platforms (AWS or Azure)
+- Data modelling and query optimisation
+
+Nice to have:
+- Java or Scala and Apache Spark
+- JavaScript, React or Node.js
+- Tableau or Power BI dashboards
+- Experience with Kafka or other streaming tools
+
+Education / experience:
+- Bachelor's degree in Computer Science, Information Technology or a related field
+- At least 2 years of experience in data engineering, software development or database administration
+- Good communication skills and the ability to explain technical topics to non-technical colleagues
+
+What we offer:
+A modern technology stack, flexible working hours, a hybrid working model, a yearly training budget and a supportive team that values clean code, code reviews and continuous learning.

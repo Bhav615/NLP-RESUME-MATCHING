@@ -1,0 +1,58 @@
+matcher,mention,skill,label,predicted,error,lev,jaccard,note
+Levenshtein ratio only,Pyhton,python,1,0,false negative,0.67,0.27,typo (transposition)
+Levenshtein ratio only,Jython,python,0,1,false positive,0.83,0.4,different language implementation
+Levenshtein ratio only,MySQL,sql,1,0,false negative,0.6,0.25,MySQL is a SQL database -> evidence of SQL
+Levenshtein ratio only,PostgreSQL,sql,1,0,false negative,0.3,0.15,SQL dialect
+Levenshtein ratio only,Postgres,sql,1,0,false negative,0.12,0.0,short name of PostgreSQL
+Levenshtein ratio only,PL/SQL,sql,1,0,false negative,0.6,0.25,Oracle SQL dialect
+Levenshtein ratio only,SQLite,sql,1,0,false negative,0.5,0.38,SQL database (variant not in lexicon)
+Levenshtein ratio only,React Native,react,1,0,false negative,0.42,0.46,React for mobile
+Levenshtein ratio only,Excel VBA,vba,1,0,false negative,0.33,0.27,VBA in Excel
+Levenshtein ratio only,Salesforce,crm,1,0,false negative,0.1,0.0,Salesforce is a CRM
+Levenshtein ratio only,Autocad 2018,autocad,1,0,false negative,0.58,0.62,version
+Levenshtein ratio only,AutoCAD,cad,1,0,false negative,0.43,0.2,AutoCAD is a CAD tool
+Levenshtein ratio only,SASS,sas,0,1,false positive,0.75,0.5,CSS preprocessor not the statistics tool
+Levenshtein ratio only,pandas,python,1,0,false negative,0.17,0.08,pandas is a Python library -> evidence of Python
+Levenshtein ratio only,Nurse,registered nurse,1,0,false negative,0.31,0.28,role noun
+Levenshtein ratio only,Topography,typography,0,1,false positive,0.9,0.57,similar string different field
+Levenshtein ratio only,Illustration,illustrator,0,1,false positive,0.83,0.56,drawing skill vs Adobe software
+Levenshtein ratio only,Wedding,welding,0,1,false positive,0.86,0.45,similar string (event planning)
+Levenshtein ratio only,Clothing,closing,0,1,false positive,0.75,0.42,similar string (apparel)
+Levenshtein ratio only,Leader,leadership,1,0,false negative,0.6,0.5,noun form
+Levenshtein ratio only,Customer Care,customer service,1,0,false negative,0.69,0.41,synonym (not in lexicon)
+Levenshtein ratio only,Ledger,general ledger,1,0,false negative,0.43,0.38,short form
+Char-trigram Jaccard only,Pyhton,python,1,0,false negative,0.67,0.27,typo (transposition)
+Char-trigram Jaccard only,Pythn,python,1,0,false negative,0.83,0.44,typo (missing letter)
+Char-trigram Jaccard only,sci-kit learn,scikit-learn,1,0,false negative,0.85,0.44,hyphen variant
+Char-trigram Jaccard only,MySQL,sql,1,0,false negative,0.6,0.25,MySQL is a SQL database -> evidence of SQL
+Char-trigram Jaccard only,PostgreSQL,sql,1,0,false negative,0.3,0.15,SQL dialect
+Char-trigram Jaccard only,Postgres,sql,1,0,false negative,0.12,0.0,short name of PostgreSQL
+Char-trigram Jaccard only,T-SQL,sql,1,0,false negative,0.75,0.29,Microsoft SQL dialect
+Char-trigram Jaccard only,PL/SQL,sql,1,0,false negative,0.6,0.25,Oracle SQL dialect
+Char-trigram Jaccard only,SQLite,sql,1,0,false negative,0.5,0.38,SQL database (variant not in lexicon)
+Char-trigram Jaccard only,ASP.NET,dotnet,1,0,false negative,0.43,0.15,web framework of .NET
+Char-trigram Jaccard only,React Native,react,1,0,false negative,0.42,0.46,React for mobile
+Char-trigram Jaccard only,Excel VBA,vba,1,0,false negative,0.33,0.27,VBA in Excel
+Char-trigram Jaccard only,Salesforce,crm,1,0,false negative,0.1,0.0,Salesforce is a CRM
+Char-trigram Jaccard only,AutoCAD,cad,1,0,false negative,0.43,0.2,AutoCAD is a CAD tool
+Char-trigram Jaccard only,SASS,sas,0,1,false positive,0.75,0.5,CSS preprocessor not the statistics tool
+Char-trigram Jaccard only,pandas,python,1,0,false negative,0.17,0.08,pandas is a Python library -> evidence of Python
+Char-trigram Jaccard only,Nurse,registered nurse,1,0,false negative,0.31,0.28,role noun
+Char-trigram Jaccard only,Risk Assessment,student assessment,0,1,false positive,0.61,0.43,different kind of assessment
+Char-trigram Jaccard only,Topography,typography,0,1,false positive,0.9,0.57,similar string different field
+Char-trigram Jaccard only,Illustration,illustrator,0,1,false positive,0.83,0.56,drawing skill vs Adobe software
+Char-trigram Jaccard only,Machine Learning,machining,0,1,false positive,0.56,0.5,different field
+Char-trigram Jaccard only,Customer Care,customer service,1,0,false negative,0.69,0.41,synonym (not in lexicon)
+Char-trigram Jaccard only,Ledger,general ledger,1,0,false negative,0.43,0.38,short form
+Final (lexicon+implies+fuzzy),Pyhton,python,1,0,false negative,0.67,0.27,typo (transposition)
+Final (lexicon+implies+fuzzy),Pythn,python,1,0,false negative,0.83,0.44,typo (missing letter)
+Final (lexicon+implies+fuzzy),SQLite,sql,1,0,false negative,0.5,0.38,SQL database (variant not in lexicon)
+Final (lexicon+implies+fuzzy),ASP.NET,dotnet,1,0,false negative,0.43,0.15,web framework of .NET
+Final (lexicon+implies+fuzzy),pandas,python,1,0,false negative,0.17,0.08,pandas is a Python library -> evidence of Python
+Final (lexicon+implies+fuzzy),Nurse,registered nurse,1,0,false negative,0.31,0.28,role noun
+Final (lexicon+implies+fuzzy),Nursing Assistant,registered nurse,0,1,false positive,0.06,0.13,CNA is a different role
+Final (lexicon+implies+fuzzy),Risk Assessment,student assessment,0,1,false positive,0.61,0.43,different kind of assessment
+Final (lexicon+implies+fuzzy),Topography,typography,0,1,false positive,0.9,0.57,similar string different field
+Final (lexicon+implies+fuzzy),Leader,leadership,1,0,false negative,0.6,0.5,noun form
+Final (lexicon+implies+fuzzy),Customer Care,customer service,1,0,false negative,0.69,0.41,synonym (not in lexicon)
+Final (lexicon+implies+fuzzy),Ledger,general ledger,1,0,false negative,0.43,0.38,short form

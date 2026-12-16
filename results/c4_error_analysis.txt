@@ -1,0 +1,49 @@
+Error analysis: top-10 of 'TF-IDF + w2v + skill' (alpha=1.0) on the TEST split
+
+=== JD: finance (relevant category = FINANCE) ===
+ 1. OK  [FINANCE] cv=24854026 fused=0.99 (tfidf rank 1, w2v rank 6, skill rank 5) skills: budgeting, data analysis, excel, financial modeling, financial reporting, fpa, s
+ 2. OK  [FINANCE] cv=24833063 fused=0.96 (tfidf rank 2, w2v rank 2, skill rank 5) skills: budgeting, excel, financial reporting, financial statements, forecasting, gaap, 
+ 3. OK  [FINANCE] cv=70541112 fused=0.94 (tfidf rank 5, w2v rank 4, skill rank 5) skills: budgeting, communication, financial reporting, financial statements, forecasting
+ 4. OK  [FINANCE] cv=24670867 fused=0.92 (tfidf rank 4, w2v rank 11, skill rank 5) skills: budgeting, communication, excel, financial reporting, financial statements, fpa,
+ 5. OK  [FINANCE] cv=11490673 fused=0.92 (tfidf rank 3, w2v rank 12, skill rank 21) skills: budgeting, communication, financial statements, forecasting, gaap, variance anal
+ 6. BAD [ACCOUNTANT] cv=23513618 fused=0.92 (tfidf rank 7, w2v rank 7, skill rank 3) skills: budgeting, communication, cpa, excel, financial reporting, financial statements,
+      -> caused by: skill matcher (overlapping / ambiguous skills) + LABEL NOISE: related category, plausibly a good candidate
+ 7. OK  [FINANCE] cv=12858898 fused=0.91 (tfidf rank 9, w2v rank 5, skill rank 12) skills: budgeting, communication, cpa, excel, financial reporting, financial statements,
+ 8. OK  [FINANCE] cv=26767199 fused=0.91 (tfidf rank 6, w2v rank 10, skill rank 3) skills: budgeting, communication, data analysis, financial reporting, financial statemen
+ 9. OK  [FINANCE] cv=19540089 fused=0.89 (tfidf rank 8, w2v rank 13, skill rank 12) skills: budgeting, communication, cpa, financial reporting, forecasting, fpa, gaap, vari
+10. OK  [FINANCE] cv=34250007 fused=0.88 (tfidf rank 11, w2v rank 8, skill rank 5) skills: budgeting, communication, data analysis, financial reporting, financial statemen
+
+=== JD: designer (relevant category = DESIGNER) ===
+ 1. BAD [APPAREL] cv=14413257 fused=1.00 (tfidf rank 1, w2v rank 1, skill rank 3) skills: adobe creative suite, css, html, illustration, illustrator, indesign, photograph
+      -> caused by: TF-IDF (shared generic/domain words) + LABEL NOISE: related category, plausibly a good candidate
+ 2. OK  [DESIGNER] cv=15425154 fused=0.87 (tfidf rank 2, w2v rank 7, skill rank 5) skills: adobe creative suite, branding, illustration, illustrator, indesign, photography
+ 3. OK  [DESIGNER] cv=13014900 fused=0.86 (tfidf rank 3, w2v rank 6, skill rank 1) skills: adobe creative suite, branding, html, illustration, illustrator, indesign, layou
+ 4. OK  [DESIGNER] cv=18795567 fused=0.86 (tfidf rank 4, w2v rank 2, skill rank 5) skills: adobe creative suite, css, html, illustrator, photoshop, problem solving, ux des
+ 5. OK  [DESIGNER] cv=54201930 fused=0.84 (tfidf rank 5, w2v rank 4, skill rank 5) skills: adobe creative suite, branding, illustration, illustrator, indesign, layout desi
+ 6. OK  [DESIGNER] cv=34511655 fused=0.83 (tfidf rank 7, w2v rank 3, skill rank 9) skills: adobe creative suite, css, html, layout design, ux design, wireframing
+ 7. OK  [DESIGNER] cv=24285142 fused=0.83 (tfidf rank 6, w2v rank 5, skill rank 4) skills: adobe creative suite, illustration, illustrator, indesign, layout design, photog
+ 8. BAD [DIGITAL-MEDIA] cv=50219114 fused=0.75 (tfidf rank 8, w2v rank 12, skill rank 9) skills: adobe creative suite, css, html, photoshop, ux design, wireframing
+      -> caused by: TF-IDF (shared generic/domain words) + LABEL NOISE: related category, plausibly a good candidate
+ 9. BAD [PUBLIC-RELATIONS] cv=22754014 fused=0.70 (tfidf rank 10, w2v rank 11, skill rank 31) skills: layout design, photography, prototyping
+      -> caused by: TF-IDF (shared generic/domain words)
+10. OK  [DESIGNER] cv=18198627 fused=0.68 (tfidf rank 9, w2v rank 32, skill rank 2) skills: adobe creative suite, after effects, html, illustration, illustrator, indesign, 
+
+=== JD: sales (relevant category = SALES) ===
+ 1. BAD [BUSINESS-DEVELOPMENT] cv=76916835 fused=0.95 (tfidf rank 2, w2v rank 1, skill rank 74) skills: closing, communication, prospecting
+      -> caused by: word2vec (topically similar vocabulary) + LABEL NOISE: related category, plausibly a good candidate
+ 2. BAD [CONSULTANT] cv=26167298 fused=0.94 (tfidf rank 1, w2v rank 25, skill rank 2) skills: account management, b2b sales, communication, crm, excel, lead generation, ms of
+      -> caused by: TF-IDF (shared generic/domain words)
+ 3. BAD [DIGITAL-MEDIA] cv=14945250 fused=0.93 (tfidf rank 3, w2v rank 5, skill rank 3) skills: account management, communication, crm, lead generation, negotiation, pipeline m
+      -> caused by: TF-IDF (shared generic/domain words)
+ 4. BAD [APPAREL] cv=17714174 fused=0.93 (tfidf rank 4, w2v rank 3, skill rank 1) skills: account management, b2b sales, communication, crm, excel, lead generation, ms of
+      -> caused by: skill matcher (overlapping / ambiguous skills)
+ 5. OK  [SALES] cv=37540732 fused=0.90 (tfidf rank 6, w2v rank 2, skill rank 9) skills: communication, excel, lead generation, ms office, negotiation, prospecting
+ 6. BAD [BUSINESS-DEVELOPMENT] cv=29208172 fused=0.89 (tfidf rank 5, w2v rank 16, skill rank 3) skills: account management, b2b sales, communication, crm, excel, lead generation, prosp
+      -> caused by: skill matcher (overlapping / ambiguous skills) + LABEL NOISE: related category, plausibly a good candidate
+ 7. BAD [BUSINESS-DEVELOPMENT] cv=14070138 fused=0.88 (tfidf rank 7, w2v rank 10, skill rank 33) skills: closing, communication, negotiation, prospecting
+      -> caused by: TF-IDF (shared generic/domain words) + LABEL NOISE: related category, plausibly a good candidate
+ 8. BAD [BUSINESS-DEVELOPMENT] cv=27139412 fused=0.88 (tfidf rank 8, w2v rank 4, skill rank 14) skills: account management, communication, crm, negotiation, salesforce
+      -> caused by: word2vec (topically similar vocabulary) + LABEL NOISE: related category, plausibly a good candidate
+ 9. BAD [BUSINESS-DEVELOPMENT] cv=31273310 fused=0.88 (tfidf rank 9, w2v rank 6, skill rank 3) skills: account management, closing, communication, crm, lead generation, ms office, neg
+      -> caused by: skill matcher (overlapping / ambiguous skills) + LABEL NOISE: related category, plausibly a good candidate
+10. OK  [SALES] cv=10464113 fused=0.88 (tfidf rank 10, w2v rank 9, skill rank 6) skills: account management, closing, communication, crm, ms office, prospecting, salesfo

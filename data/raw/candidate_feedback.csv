@@ -1,0 +1,461 @@
+text,label,has_negation,is_mixed,stage,phrase_pool
+"To be fair, the onboarding was organised with great attention to detail. This was for a junior role.",1,0,0,offer,A
+"To be fair, the recruiter who reached out to me was clear and fair. That is my experience.",1,0,0,recruiter,A
+The onboarding was efficient and kind. That is my experience.,1,0,0,offer,A
+"From my side, the salary discussion wasted a lot of my time. That is my experience.",0,0,0,offer,A
+"In my experience, although the contract negotiation was messy and stressful, the scheduling was clear and fair. Hope this is useful.",1,0,1,communication,A
+"From my side, the offer stage was quick and transparent. That is my experience.",1,0,0,offer,A
+"In my experience, although the application portal was handled with real care, the application portal was extremely slow. Applied last spring.",0,0,1,application,A
+"In my experience, although the rejection call was chaotic and badly organised, the offer stage was easy and straightforward. Applied last spring.",1,0,1,offer,A
+"In my experience, the panel interview felt fair and relevant to the job.",1,0,0,interview,A
+"Overall, although the onboarding wasted a lot of my time, the take-home assignment was very well structured. Applied last spring.",1,0,1,assessment,A
+The final round was chaotic and badly organised. That is my experience.,0,0,0,interview,A
+"In my experience, uploading my CV was friendly and professional, but the recruiter who reached out to me left a bad impression of the company. Applied last spring.",0,0,1,recruiter,B
+I have to say the application portal was easy and straightforward.,1,0,0,application,A
+I have to say the online assessment felt careless and unprofessional. Applied last spring.,0,0,0,assessment,A
+"In my experience, the scheduling felt warm and encouraging. Just sharing for other applicants.",1,0,0,communication,B
+"Honestly, the onboarding made me feel ignored. This was for a junior role.",0,0,0,offer,A
+"In my experience, although the recruiter had nothing to do with the actual job, the final round was very well structured. This was for a junior role.",1,0,1,interview,A
+"Honestly, the offer stage felt careless and unprofessional, but applying through the website was easy and straightforward.",1,0,1,application,A
+"In my experience, applying through the website was a huge disappointment. Just sharing for other applicants.",0,0,0,application,B
+"In my experience, although my first call with the recruiter left a bad impression of the company, the offer stage felt warm and encouraging. Applied last spring.",1,0,1,offer,B
+"From my side, the recruiter was efficient and kind. Applied last spring.",1,0,0,recruiter,A
+The salary discussion was very well structured. Just sharing for other applicants.,1,0,0,offer,A
+"Overall, the online application was quick and transparent, but the salary discussion was slow and disorganised. That is my experience.",0,0,1,offer,A
+"To be fair, the updates during the process was not as hard as I feared. Hope this is useful.",1,1,0,communication,A
+"To be fair, the follow-up emails was efficient and kind. Applied for a remote position.",1,0,0,communication,A
+"To be fair, the scheduling was poorly structured. Applied last spring.",0,0,0,communication,A
+"In my experience, the recruiter felt fair and relevant to the job. This was for a junior role.",1,0,0,recruiter,A
+"In my experience, the online assessment was easy and straightforward.",1,0,0,assessment,A
+"Overall, the case study task was not unpleasant. Applied last spring.",1,1,0,assessment,A
+"Overall, the application portal made me feel welcome.",1,0,0,application,A
+"Overall, the application form exceeded my expectations. Just sharing for other applicants.",1,0,0,application,B
+"Overall, the final round was easy and straightforward. Applied for a remote position.",1,0,0,interview,A
+"Honestly, the interviewers was confusing and unfair. Just sharing for other applicants.",0,0,0,interview,A
+"From my side, the response time was respectful of my time.",1,0,0,communication,A
+"In my experience, applying through the website felt careless and unprofessional. That is my experience.",0,0,0,application,A
+I still have not heard anything since the salary discussion. This was for a junior role.,0,1,0,offer,B
+"In my experience, the application form was friendly and professional, but the personality test was rude and dismissive. This was for a junior role.",0,0,1,assessment,B
+"To be fair, the interviewers felt fair and relevant to the job. Hope this is useful.",1,0,0,interview,A
+"To be fair, my first call with the recruiter gave me a great impression of the company. Applied last spring.",1,0,0,recruiter,B
+I have to say my first call with the recruiter wasted a lot of my time. This was for a junior role.,0,0,0,recruiter,A
+The online application was messy and stressful. Applied for a remote position.,0,0,0,application,A
+"Honestly, the final round made me feel welcome, but the application form was slow and disorganised. Hope this is useful.",0,0,1,application,A
+"To be fair, the rejection call was organised with great attention to detail. Hope this is useful.",1,0,0,offer,A
+"From my side, the follow-up emails was clear and fair. Applied last spring.",1,0,0,communication,A
+"In my experience, the interviewers was organised with great attention to detail. This was for a junior role.",1,0,0,interview,A
+"In my experience, the online assessment was slow and disorganised. This was for a junior role.",0,0,0,assessment,A
+"To be fair, although the communication was rude and dismissive, applying through the website was friendly and professional. Hope this is useful.",1,0,1,application,B
+"In my experience, the case study task made me feel welcome. Just sharing for other applicants.",1,0,0,assessment,A
+I have to say the communication was slow and disorganised. Applied last spring.,0,0,0,communication,A
+"From my side, the scheduling was easy and straightforward. Hope this is useful.",1,0,0,communication,A
+"From my side, the application portal was efficient and kind. Applied for a remote position.",1,0,0,application,A
+The communication was quick and transparent. This was for a junior role.,1,0,0,communication,A
+"In my experience, the offer stage was rude and dismissive. That is my experience.",0,0,0,offer,B
+I have to say the onboarding made me feel ignored.,0,0,0,offer,A
+"Honestly, the take-home assignment felt warm and encouraging. Applied last spring.",1,0,0,assessment,B
+"To be fair, the application portal was efficient and kind. Applied for a remote position.",1,0,0,application,A
+"Honestly, the scheduling was rude and dismissive. Applied last spring.",0,0,0,communication,B
+"To be fair, the take-home assignment was rude and dismissive. This was for a junior role.",0,0,0,assessment,B
+"From my side, the response time wasted a lot of my time, but the HR contact made me feel welcome. That is my experience.",1,0,1,recruiter,A
+"In my experience, my first call with the recruiter was handled with real care. Applied last spring.",1,0,0,recruiter,A
+"In my experience, applying through the website was respectful of my time, but the updates during the process had nothing to do with the actual job. Applied last spring.",0,0,1,communication,A
+"From my side, the communication was not boring in any way. Just sharing for other applicants.",1,1,0,communication,A
+"Honestly, the rejection call did not waste my time. That is my experience.",1,1,0,offer,A
+"In my experience, the scheduling made me feel welcome. Hope this is useful.",1,0,0,communication,A
+"Overall, the personality test exceeded my expectations, but the case study task was rude and dismissive. Applied for a remote position.",0,0,1,assessment,B
+"In my experience, the recruiter who reached out to me was well run and pleasant. Just sharing for other applicants.",1,0,0,recruiter,A
+"To be fair, the updates during the process made me feel welcome, but the HR contact was complicated and buggy. Applied for a remote position.",0,0,1,recruiter,A
+"To be fair, the final round was frustrating from start to finish. Just sharing for other applicants.",0,0,0,interview,B
+"I have to say the panel interview was frustrating from start to finish, but my first call with the recruiter felt warm and encouraging. This was for a junior role.",1,0,1,recruiter,B
+"In my experience, applying through the website was clear and fair. That is my experience.",1,0,0,application,A
+"Overall, the panel interview wasted a lot of my time. That is my experience.",0,0,0,interview,A
+"Overall, the scheduling was slow and disorganised. That is my experience.",0,0,0,communication,A
+"Overall, the application portal was not as hard as I feared. This was for a junior role.",1,1,0,application,A
+"To be fair, the personality test was very well structured. Applied last spring.",1,0,0,assessment,A
+The technical interview was not what was promised. Applied last spring.,0,1,0,interview,A
+"Honestly, although the recruiter felt careless and unprofessional, the interview was efficient and kind.",1,0,1,interview,A
+"Overall, the communication was handled with real care.",1,0,0,communication,A
+"In my experience, the take-home assignment was friendly and professional. This was for a junior role.",1,0,0,assessment,B
+The talent acquisition team was frustrating from start to finish. Hope this is useful.,0,0,0,recruiter,B
+The interview gave me a great impression of the company.,1,0,0,interview,B
+"To be fair, the offer stage exceeded my expectations. Hope this is useful.",1,0,0,offer,B
+"In my experience, the HR contact was extremely slow. Hope this is useful.",0,0,0,recruiter,A
+I have to say the personality test had nothing to do with the actual job.,0,0,0,assessment,A
+The response time was messy and stressful. This was for a junior role.,0,0,0,communication,A
+I have to say the recruiter who reached out to me had no unnecessary steps. Hope this is useful.,1,1,0,recruiter,A
+"Honestly, the recruiter who reached out to me made me feel welcome. Applied for a remote position.",1,0,0,recruiter,A
+"Honestly, the updates during the process gave me a great impression of the company. Just sharing for other applicants.",1,0,0,communication,B
+"To be fair, the case study task was chaotic and badly organised. This was for a junior role.",0,0,0,assessment,A
+"Overall, the talent acquisition team was not stressful at all. Just sharing for other applicants.",1,1,0,recruiter,B
+"Honestly, the contract negotiation did not waste my time. Applied last spring.",1,1,0,offer,A
+"Overall, the salary discussion wasted a lot of my time. Just sharing for other applicants.",0,0,0,offer,A
+"Overall, the coding test was efficient and kind. Just sharing for other applicants.",1,0,0,assessment,A
+"To be fair, the talent acquisition team was not helpful at all. Just sharing for other applicants.",0,1,0,recruiter,A
+"Honestly, the personality test did not waste my time. This was for a junior role.",1,1,0,assessment,A
+"I have to say the technical interview was chaotic and badly organised, but the case study task felt fair and relevant to the job. Applied for a remote position.",1,0,1,assessment,A
+"In my experience, the recruiter was quick and transparent. Just sharing for other applicants.",1,0,0,recruiter,A
+"Honestly, the video interview was smooth and well organised.",1,0,0,interview,A
+The onboarding was very well structured. Applied for a remote position.,1,0,0,offer,A
+"Honestly, the online assessment was handled with real care. Hope this is useful.",1,0,0,assessment,A
+"Honestly, the response time was handled with zero attention to detail, but applying through the website was smooth and well organised. Applied for a remote position.",1,0,1,application,A
+"In my experience, the application form was friendly and professional. Just sharing for other applicants.",1,0,0,application,B
+The application form was efficient and kind. Hope this is useful.,1,0,0,application,A
+"To be fair, the online assessment was friendly and professional. Just sharing for other applicants.",1,0,0,assessment,B
+"In my experience, the personality test felt fair and relevant to the job, but the follow-up emails was handled with zero attention to detail. This was for a junior role.",0,0,1,communication,A
+"In my experience, the rejection call was clear and fair.",1,0,0,offer,A
+I have to say the online assessment was handled with zero attention to detail. Hope this is useful.,0,0,0,assessment,A
+"Honestly, although the scheduling was efficient and kind, my first call with the recruiter was handled with zero attention to detail.",0,0,1,recruiter,A
+The onboarding exceeded my expectations. Applied last spring.,1,0,0,offer,B
+"Overall, the take-home assignment was genuinely enjoyable. Hope this is useful.",1,0,0,assessment,B
+"To be fair, the communication felt cold and arrogant, but the final round was friendly and professional. Hope this is useful.",1,0,1,interview,B
+"I have to say although the onboarding wasted a lot of my time, the follow-up emails was handled with real care. That is my experience.",1,0,1,communication,A
+"From my side, the updates during the process had no unnecessary steps. Just sharing for other applicants.",1,1,0,communication,A
+"Overall, the HR contact was well run and pleasant.",1,0,0,recruiter,A
+"Overall, the panel interview was not unpleasant.",1,1,0,interview,A
+"Honestly, the personality test was confusing and unfair. Just sharing for other applicants.",0,0,0,assessment,A
+"In my experience, the scheduling was quick and transparent. That is my experience.",1,0,0,communication,A
+I have to say the rejection call was genuinely enjoyable.,1,0,0,offer,B
+I have to say the recruiter was efficient and kind. That is my experience.,1,0,0,recruiter,A
+"To be fair, the follow-up emails felt warm and encouraging.",1,0,0,communication,B
+The application form felt cold and arrogant. Applied for a remote position.,0,0,0,application,B
+"In my experience, the personality test felt fair and relevant to the job.",1,0,0,assessment,A
+The onboarding exceeded my expectations. Hope this is useful.,1,0,0,offer,B
+"Honestly, the onboarding made me feel ignored. Applied last spring.",0,0,0,offer,A
+"Honestly, the contract negotiation was very well structured. That is my experience.",1,0,0,offer,A
+"From my side, the contract negotiation felt careless and unprofessional. Applied last spring.",0,0,0,offer,A
+The panel interview was genuinely enjoyable.,1,0,0,interview,B
+"Honestly, the onboarding was smooth and well organised. Just sharing for other applicants.",1,0,0,offer,A
+"To be fair, the contract negotiation was not as hard as I feared. That is my experience.",1,1,0,offer,A
+I have to say the coding test felt fair and relevant to the job. Hope this is useful.,1,0,0,assessment,A
+The case study task never felt rushed. Applied for a remote position.,1,1,0,assessment,B
+My first call with the recruiter was well run and pleasant.,1,0,0,recruiter,A
+"Honestly, the online application was messy and stressful. That is my experience.",0,0,0,application,A
+"Honestly, the offer stage felt warm and encouraging. That is my experience.",1,0,0,offer,B
+"In my experience, uploading my CV was very well structured.",1,0,0,application,A
+I have to say my first call with the recruiter did not give me any useful feedback. This was for a junior role.,0,1,0,recruiter,A
+"I have to say although the contract negotiation left a bad impression of the company, applying through the website was friendly and professional. This was for a junior role.",1,0,1,application,B
+"In my experience, although the onboarding left a bad impression of the company, the onboarding felt warm and encouraging. Hope this is useful.",1,0,1,offer,B
+"From my side, the onboarding was easy and straightforward, but the interviewers was confusing and unfair. This was for a junior role.",0,0,1,interview,A
+"Overall, the updates during the process was very well structured. Hope this is useful.",1,0,0,communication,A
+"From my side, the recruiter who reached out to me had nothing to do with the actual job.",0,0,0,recruiter,A
+"Honestly, the HR contact made me feel ignored. Hope this is useful.",0,0,0,recruiter,A
+"To be fair, the final round was smooth and well organised.",1,0,0,interview,A
+"In my experience, the case study task was clear and fair. This was for a junior role.",1,0,0,assessment,A
+"In my experience, the take-home assignment was chaotic and badly organised, but the case study task was efficient and kind. Just sharing for other applicants.",1,0,1,assessment,A
+"In my experience, applying through the website was smooth and well organised. Applied last spring.",1,0,0,application,A
+"To be fair, the online application did not respect my time. Just sharing for other applicants.",0,1,0,application,B
+"In my experience, the application portal was chaotic and badly organised. That is my experience.",0,0,0,application,A
+"Overall, the online application was clear and fair, but the online assessment was messy and stressful. Applied for a remote position.",0,0,1,assessment,A
+"In my experience, although the panel interview was handled with zero attention to detail, the talent acquisition team was well run and pleasant. Hope this is useful.",1,0,1,recruiter,A
+I have to say my first call with the recruiter was efficient and kind. Applied for a remote position.,1,0,0,recruiter,A
+I have to say the case study task was not well organised. Just sharing for other applicants.,0,1,0,assessment,B
+Nobody contacted me after the online assessment. That is my experience.,0,1,0,assessment,B
+"Honestly, the coding test was handled with real care. Applied last spring.",1,0,0,assessment,A
+"To be fair, the video interview was poorly structured. Applied for a remote position.",0,0,0,interview,A
+"From my side, although the final round gave me a great impression of the company, the take-home assignment felt cold and arrogant. Applied for a remote position.",0,0,1,assessment,B
+The offer stage was a huge disappointment. Just sharing for other applicants.,0,0,0,offer,B
+"My first call with the recruiter was frustrating from start to finish, but the communication was genuinely enjoyable.",1,0,1,communication,B
+"To be fair, the HR contact never felt rushed. Applied last spring.",1,1,0,recruiter,B
+I have to say applying through the website was complicated and buggy.,0,0,0,application,A
+"Honestly, uploading my CV was genuinely enjoyable. Hope this is useful.",1,0,0,application,B
+"Honestly, applying through the website did not feel like an interrogation.",1,1,0,application,A
+"Overall, the updates during the process gave me a great impression of the company. Hope this is useful.",1,0,0,communication,B
+"Overall, the personality test gave me a great impression of the company. Applied last spring.",1,0,0,assessment,B
+"To be fair, although the contract negotiation was easy and straightforward, applying through the website was complicated and buggy.",0,0,1,application,A
+"To be fair, the personality test did not feel like an interrogation. That is my experience.",1,1,0,assessment,A
+"From my side, the onboarding did not waste my time. Applied last spring.",1,1,0,offer,A
+"Overall, the recruiter was handled with real care. Hope this is useful.",1,0,0,recruiter,A
+"Overall, my first call with the recruiter was complicated and buggy. This was for a junior role.",0,0,0,recruiter,A
+"Honestly, the salary discussion felt cold and arrogant. Applied last spring.",0,0,0,offer,B
+I have to say the follow-up emails was organised with great attention to detail. Applied for a remote position.,1,0,0,communication,A
+"The personality test gave me a great impression of the company, but the interview left a bad impression of the company.",0,0,1,interview,B
+The talent acquisition team was easy and straightforward. Just sharing for other applicants.,1,0,0,recruiter,A
+"Overall, the take-home assignment was confusing and unfair. Just sharing for other applicants.",0,0,0,assessment,A
+The updates during the process was organised with great attention to detail.,1,0,0,communication,A
+"From my side, the video interview was poorly structured. Hope this is useful.",0,0,0,interview,A
+"In my experience, the talent acquisition team was chaotic and badly organised, but the online application was handled with real care. Just sharing for other applicants.",1,0,1,application,A
+"From my side, the talent acquisition team felt fair and relevant to the job. That is my experience.",1,0,0,recruiter,A
+"In my experience, my first call with the recruiter was slow and disorganised. Applied last spring.",0,0,0,recruiter,A
+I have to say the coding test did not feel like an interrogation. Applied for a remote position.,1,1,0,assessment,A
+I never got a reply after the interviewers. This was for a junior role.,0,1,0,interview,A
+"Honestly, the interviewers was friendly and professional. Applied for a remote position.",1,0,0,interview,B
+"To be fair, the interviewers felt careless and unprofessional. Applied for a remote position.",0,0,0,interview,A
+"Honestly, the take-home assignment was extremely slow. That is my experience.",0,0,0,assessment,A
+Uploading my CV did not waste my time.,1,1,0,application,A
+"Honestly, the take-home assignment felt fair and relevant to the job. Applied last spring.",1,0,0,assessment,A
+"From my side, the personality test felt cold and arrogant.",0,0,0,assessment,B
+"From my side, applying through the website was extremely slow. Applied last spring.",0,0,0,application,A
+"I have to say although the offer stage was quick and transparent, the contract negotiation was messy and stressful. Applied for a remote position.",0,0,1,offer,A
+"In my experience, the salary discussion left a bad impression of the company. Hope this is useful.",0,0,0,offer,B
+The communication was clear and fair. Hope this is useful.,1,0,0,communication,A
+The application form felt fair and relevant to the job. That is my experience.,1,0,0,application,A
+"Overall, applying through the website was chaotic and badly organised. This was for a junior role.",0,0,0,application,A
+"Although the online assessment was rude and dismissive, the panel interview was friendly and professional. Just sharing for other applicants.",1,0,1,interview,B
+"Overall, the interview felt cold and arrogant, but the offer stage was friendly and professional. Applied last spring.",1,0,1,offer,B
+"Uploading my CV felt warm and encouraging, but the communication felt cold and arrogant. Just sharing for other applicants.",0,0,1,communication,B
+"From my side, the interviewers was friendly and professional, but the salary discussion was rude and dismissive. Applied last spring.",0,0,1,offer,B
+"In my experience, the contract negotiation never felt rushed. This was for a junior role.",1,1,0,offer,B
+I have to say the HR contact had no unnecessary steps. Just sharing for other applicants.,1,1,0,recruiter,A
+"In my experience, the application portal was friendly and professional. Just sharing for other applicants.",1,0,0,application,B
+"In my experience, the video interview was respectful of my time. This was for a junior role.",1,0,0,interview,A
+"Honestly, the contract negotiation had nothing to do with the actual job, but the recruiter who reached out to me made me feel welcome. Just sharing for other applicants.",1,0,1,recruiter,A
+"In my experience, the follow-up emails was frustrating from start to finish. Just sharing for other applicants.",0,0,0,communication,B
+I have to say the video interview was quick and transparent. Applied last spring.,1,0,0,interview,A
+I have to say the talent acquisition team did not waste my time. Hope this is useful.,1,1,0,recruiter,A
+"To be fair, the application portal was not stressful at all.",1,1,0,application,B
+"To be fair, the final round was well run and pleasant.",1,0,0,interview,A
+"Overall, the application portal had no unnecessary steps. Hope this is useful.",1,1,0,application,A
+The panel interview was rude and dismissive. Applied last spring.,0,0,0,interview,B
+"Honestly, the technical interview felt fair and relevant to the job. Applied for a remote position.",1,0,0,interview,A
+"Overall, the updates during the process was organised with great attention to detail. Just sharing for other applicants.",1,0,0,communication,A
+The take-home assignment was a huge disappointment. Applied for a remote position.,0,0,0,assessment,B
+The follow-up emails was handled with real care. Applied last spring.,1,0,0,communication,A
+"To be fair, the video interview made me feel ignored.",0,0,0,interview,A
+I have to say the personality test was easy and straightforward. Hope this is useful.,1,0,0,assessment,A
+I have to say the case study task was not boring in any way. Hope this is useful.,1,1,0,assessment,A
+The online assessment had no unnecessary steps. Just sharing for other applicants.,1,1,0,assessment,A
+The onboarding was quick and transparent. Hope this is useful.,1,0,0,offer,A
+"To be fair, applying through the website made me feel ignored, but the interview made me feel welcome. Just sharing for other applicants.",1,0,1,interview,A
+"Overall, the online assessment was well run and pleasant. Applied for a remote position.",1,0,0,assessment,A
+I have to say the scheduling was not unpleasant. Applied last spring.,1,1,0,communication,A
+"From my side, the salary discussion gave me a great impression of the company.",1,0,0,offer,B
+"Although the rejection call was clear and fair, uploading my CV wasted a lot of my time. Hope this is useful.",0,0,1,application,A
+"To be fair, the rejection call exceeded my expectations. That is my experience.",1,0,0,offer,B
+The scheduling was smooth and well organised.,1,0,0,communication,A
+"In my experience, the interview gave me a great impression of the company.",1,0,0,interview,B
+"The recruiter who reached out to me was quick and transparent, but the salary discussion wasted a lot of my time. Applied last spring.",0,0,1,offer,A
+"Overall, the follow-up emails made me feel ignored, but the rejection call was respectful of my time. Applied for a remote position.",1,0,1,offer,A
+"From my side, the contract negotiation felt fair and relevant to the job. This was for a junior role.",1,0,0,offer,A
+"Honestly, the personality test was complicated and buggy. Just sharing for other applicants.",0,0,0,assessment,A
+The application form left a bad impression of the company. This was for a junior role.,0,0,0,application,B
+I still have not heard anything since the application form. This was for a junior role.,0,1,0,application,A
+"In my experience, the recruiter was respectful of my time. This was for a junior role.",1,0,0,recruiter,A
+"Honestly, although the coding test wasted a lot of my time, the interviewers was clear and fair.",1,0,1,interview,A
+"To be fair, although the online application was a huge disappointment, the talent acquisition team was friendly and professional. Applied last spring.",1,0,1,recruiter,B
+"I have to say the updates during the process was confusing and unfair, but the response time was handled with real care. Hope this is useful.",1,0,1,communication,A
+The follow-up emails was organised with great attention to detail. This was for a junior role.,1,0,0,communication,A
+"From my side, the case study task was respectful of my time. This was for a junior role.",1,0,0,assessment,A
+"Overall, the coding test was handled with real care. This was for a junior role.",1,0,0,assessment,A
+"In my experience, the recruiter gave me a great impression of the company. Hope this is useful.",1,0,0,recruiter,B
+"Honestly, the rejection call was well run and pleasant. Applied last spring.",1,0,0,offer,A
+"Overall, the application form was efficient and kind. This was for a junior role.",1,0,0,application,A
+Applying through the website was quick and transparent. Applied for a remote position.,1,0,0,application,A
+"To be fair, uploading my CV was clear and fair.",1,0,0,application,A
+"Overall, the application form felt fair and relevant to the job. Applied last spring.",1,0,0,application,A
+"In my experience, the response time exceeded my expectations. Applied for a remote position.",1,0,0,communication,B
+"Overall, the onboarding was confusing and unfair. This was for a junior role.",0,0,0,offer,A
+"Honestly, the updates during the process was handled with zero attention to detail. Just sharing for other applicants.",0,0,0,communication,A
+"In my experience, the video interview was a huge disappointment. That is my experience.",0,0,0,interview,B
+"From my side, the updates during the process was frustrating from start to finish. Just sharing for other applicants.",0,0,0,communication,B
+"To be fair, although the follow-up emails wasted a lot of my time, the contract negotiation felt fair and relevant to the job. Just sharing for other applicants.",1,0,1,offer,A
+"From my side, the application form was handled with real care.",1,0,0,application,A
+"Honestly, the online assessment made me feel ignored. This was for a junior role.",0,0,0,assessment,A
+"Overall, my first call with the recruiter was easy and straightforward. Applied for a remote position.",1,0,0,recruiter,A
+"Overall, the onboarding never felt rushed. Just sharing for other applicants.",1,1,0,offer,B
+Uploading my CV was very well structured. Hope this is useful.,1,0,0,application,A
+"Honestly, the application form was genuinely enjoyable. Hope this is useful.",1,0,0,application,B
+"From my side, the updates during the process had nothing to do with the actual job. This was for a junior role.",0,0,0,communication,A
+The updates during the process was organised with great attention to detail. Applied last spring.,1,0,0,communication,A
+"Overall, uploading my CV was not boring in any way. This was for a junior role.",1,1,0,application,A
+"Overall, the talent acquisition team made me feel ignored.",0,0,0,recruiter,A
+"To be fair, although the response time gave me a great impression of the company, the coding test left a bad impression of the company. Just sharing for other applicants.",0,0,1,assessment,B
+"In my experience, the updates during the process wasted a lot of my time. Applied last spring.",0,0,0,communication,A
+"In my experience, the offer stage was slow and disorganised. Hope this is useful.",0,0,0,offer,A
+"In my experience, applying through the website was very well structured. Just sharing for other applicants.",1,0,0,application,A
+"From my side, the technical interview was complicated and buggy. That is my experience.",0,0,0,interview,A
+"To be fair, the offer stage left a bad impression of the company.",0,0,0,offer,B
+"From my side, the application portal was messy and stressful. Applied last spring.",0,0,0,application,A
+The recruiter who reached out to me was not unpleasant. This was for a junior role.,1,1,0,recruiter,A
+"In my experience, the offer stage was very well structured.",1,0,0,offer,A
+"To be fair, the talent acquisition team was extremely slow, but the take-home assignment was handled with real care. That is my experience.",1,0,1,assessment,A
+I still have not heard anything since the offer stage. Hope this is useful.,0,1,0,offer,A
+"Overall, the technical interview was poorly structured. Hope this is useful.",0,0,0,interview,A
+"From my side, the response time felt cold and arrogant. Applied for a remote position.",0,0,0,communication,B
+The rejection call made me feel ignored. Hope this is useful.,0,0,0,offer,A
+"From my side, the video interview was organised with great attention to detail. That is my experience.",1,0,0,interview,A
+The personality test was respectful of my time.,1,0,0,assessment,A
+"Overall, the HR contact gave me a great impression of the company. This was for a junior role.",1,0,0,recruiter,B
+"To be fair, the final round felt fair and relevant to the job. Applied for a remote position.",1,0,0,interview,A
+The coding test felt warm and encouraging. Hope this is useful.,1,0,0,assessment,B
+I have to say the salary discussion was not boring in any way. Applied for a remote position.,1,1,0,offer,A
+"To be fair, the online assessment left a bad impression of the company, but the contract negotiation was genuinely enjoyable. Applied for a remote position.",1,0,1,offer,B
+I have to say uploading my CV was not unpleasant. That is my experience.,1,1,0,application,A
+"To be fair, the talent acquisition team was clear and fair.",1,0,0,recruiter,A
+I have to say the panel interview was confusing and unfair. Just sharing for other applicants.,0,0,0,interview,A
+"Honestly, the updates during the process was confusing and unfair, but the rejection call was quick and transparent. This was for a junior role.",1,0,1,offer,A
+"In my experience, the HR contact was messy and stressful.",0,0,0,recruiter,A
+"To be fair, the talent acquisition team left a bad impression of the company. Applied for a remote position.",0,0,0,recruiter,B
+The contract negotiation was very well structured. Applied last spring.,1,0,0,offer,A
+"To be fair, the scheduling was messy and stressful, but the personality test was well run and pleasant. This was for a junior role.",1,0,1,assessment,A
+"Overall, the response time was rude and dismissive. Just sharing for other applicants.",0,0,0,communication,B
+The application portal was clear and fair. Hope this is useful.,1,0,0,application,A
+"Honestly, the rejection call was easy and straightforward, but the application portal was extremely slow. Just sharing for other applicants.",0,0,1,application,A
+"Honestly, the salary discussion felt warm and encouraging.",1,0,0,offer,B
+I have to say the salary discussion was very well structured. Just sharing for other applicants.,1,0,0,offer,A
+"Honestly, the rejection call felt cold and arrogant. This was for a junior role.",0,0,0,offer,B
+"In my experience, the panel interview was genuinely enjoyable. Applied for a remote position.",1,0,0,interview,B
+"To be fair, the onboarding wasted a lot of my time. Just sharing for other applicants.",0,0,0,offer,A
+"To be fair, the HR contact was complicated and buggy, but the personality test was easy and straightforward. Applied last spring.",1,0,1,assessment,A
+"From my side, the talent acquisition team was smooth and well organised. That is my experience.",1,0,0,recruiter,A
+"Overall, the video interview made me feel welcome. Applied for a remote position.",1,0,0,interview,A
+I have to say the technical interview had no unnecessary steps. Applied for a remote position.,1,1,0,interview,A
+"Overall, the updates during the process made me feel welcome. Applied for a remote position.",1,0,0,communication,A
+"From my side, the technical interview was respectful of my time. Just sharing for other applicants.",1,0,0,interview,A
+"In my experience, the follow-up emails was organised with great attention to detail. Applied last spring.",1,0,0,communication,A
+"Overall, the rejection call was smooth and well organised. That is my experience.",1,0,0,offer,A
+The application form was handled with real care. Hope this is useful.,1,0,0,application,A
+The technical interview was quick and transparent. Hope this is useful.,1,0,0,interview,A
+"Overall, the salary discussion was genuinely enjoyable. This was for a junior role.",1,0,0,offer,B
+"Overall, the offer stage was not what was promised. This was for a junior role.",0,1,0,offer,A
+"Overall, the interviewers was extremely slow. Applied last spring.",0,0,0,interview,A
+"Honestly, the HR contact was easy and straightforward. Just sharing for other applicants.",1,0,0,recruiter,A
+"To be fair, the final round was organised with great attention to detail. That is my experience.",1,0,0,interview,A
+"Overall, the interviewers was well run and pleasant. Just sharing for other applicants.",1,0,0,interview,A
+The salary discussion was easy and straightforward.,1,0,0,offer,A
+"Overall, the panel interview was extremely slow. Just sharing for other applicants.",0,0,0,interview,A
+"In my experience, the application portal had nothing to do with the actual job. That is my experience.",0,0,0,application,A
+"In my experience, the application portal had no unnecessary steps.",1,1,0,application,A
+"Overall, the technical interview did not feel like an interrogation. Applied last spring.",1,1,0,interview,A
+I have to say the rejection call was poorly structured.,0,0,0,offer,A
+"To be fair, the coding test was easy and straightforward. Hope this is useful.",1,0,0,assessment,A
+"Honestly, applying through the website made me feel welcome. Applied for a remote position.",1,0,0,application,A
+"Overall, the HR contact was very well structured. Applied for a remote position.",1,0,0,recruiter,A
+"To be fair, the video interview did not respect my time. Applied for a remote position.",0,1,0,interview,B
+"To be fair, although the interview wasted a lot of my time, the coding test was handled with real care.",1,0,1,assessment,A
+The contract negotiation exceeded my expectations. Hope this is useful.,1,0,0,offer,B
+I have to say the application form was slow and disorganised. Applied for a remote position.,0,0,0,application,A
+"To be fair, the contract negotiation was handled with real care. Hope this is useful.",1,0,0,offer,A
+"Overall, the rejection call gave me a great impression of the company.",1,0,0,offer,B
+"From my side, the rejection call was easy and straightforward, but the application portal was messy and stressful. Just sharing for other applicants.",0,0,1,application,A
+I have to say the response time was easy and straightforward. Hope this is useful.,1,0,0,communication,A
+"To be fair, the interviewers was well run and pleasant. Just sharing for other applicants.",1,0,0,interview,A
+"Honestly, the contract negotiation was quick and transparent. Applied last spring.",1,0,0,offer,A
+"In my experience, the talent acquisition team was organised with great attention to detail. This was for a junior role.",1,0,0,recruiter,A
+The take-home assignment was easy and straightforward. Just sharing for other applicants.,1,0,0,assessment,A
+"Overall, the salary discussion did not feel like an interrogation. This was for a junior role.",1,1,0,offer,A
+"From my side, the onboarding wasted a lot of my time, but the updates during the process was very well structured.",1,0,1,communication,A
+"Honestly, the communication was smooth and well organised. Applied last spring.",1,0,0,communication,A
+"From my side, the coding test was respectful of my time. This was for a junior role.",1,0,0,assessment,A
+"To be fair, the updates during the process never felt fair.",0,1,0,communication,A
+I have to say the recruiter who reached out to me never felt rushed. Applied last spring.,1,1,0,recruiter,B
+"In my experience, the scheduling was a huge disappointment. This was for a junior role.",0,0,0,communication,B
+"Honestly, the follow-up emails exceeded my expectations.",1,0,0,communication,B
+"Overall, my first call with the recruiter was not well organised.",0,1,0,recruiter,B
+The rejection call had no unnecessary steps. Applied last spring.,1,1,0,offer,A
+"In my experience, the contract negotiation was efficient and kind. That is my experience.",1,0,0,offer,A
+"To be fair, the response time felt warm and encouraging. This was for a junior role.",1,0,0,communication,B
+I have to say the coding test did not waste my time. Hope this is useful.,1,1,0,assessment,A
+"To be fair, the follow-up emails felt careless and unprofessional. This was for a junior role.",0,0,0,communication,A
+"I have to say the coding test felt careless and unprofessional, but the salary discussion was quick and transparent. Applied for a remote position.",1,0,1,offer,A
+"In my experience, the final round was clear and fair. Just sharing for other applicants.",1,0,0,interview,A
+"From my side, the video interview was clear and fair.",1,0,0,interview,A
+"From my side, applying through the website had no unnecessary steps. This was for a junior role.",1,1,0,application,A
+"Honestly, uploading my CV felt careless and unprofessional. Hope this is useful.",0,0,0,application,A
+"From my side, the rejection call had nothing to do with the actual job, but my first call with the recruiter was smooth and well organised. Applied for a remote position.",1,0,1,recruiter,A
+"From my side, the scheduling felt cold and arrogant. This was for a junior role.",0,0,0,communication,B
+"In my experience, the HR contact was extremely slow. This was for a junior role.",0,0,0,recruiter,A
+"In my experience, the take-home assignment was easy and straightforward. Just sharing for other applicants.",1,0,0,assessment,A
+I have to say the follow-up emails was messy and stressful. That is my experience.,0,0,0,communication,A
+"In my experience, the personality test exceeded my expectations. Just sharing for other applicants.",1,0,0,assessment,B
+The salary discussion felt fair and relevant to the job. Just sharing for other applicants.,1,0,0,offer,A
+I have to say the response time was smooth and well organised. Hope this is useful.,1,0,0,communication,A
+"To be fair, the take-home assignment felt cold and arrogant. This was for a junior role.",0,0,0,assessment,B
+"From my side, applying through the website gave me a great impression of the company, but the interview left a bad impression of the company. Just sharing for other applicants.",0,0,1,interview,B
+"Overall, the communication was well run and pleasant. Applied for a remote position.",1,0,0,communication,A
+"Honestly, the HR contact was not as hard as I feared. Applied last spring.",1,1,0,recruiter,A
+"In my experience, my first call with the recruiter was extremely slow. Applied last spring.",0,0,0,recruiter,A
+"Honestly, the take-home assignment was poorly structured. Just sharing for other applicants.",0,0,0,assessment,A
+I have to say my first call with the recruiter was not clear. Applied for a remote position.,0,1,0,recruiter,A
+The talent acquisition team made me feel welcome. That is my experience.,1,0,0,recruiter,A
+"Honestly, the contract negotiation was quick and transparent. Applied for a remote position.",1,0,0,offer,A
+"To be fair, the updates during the process was rude and dismissive, but the recruiter felt warm and encouraging. Applied for a remote position.",1,0,1,recruiter,B
+"Overall, the panel interview was easy and straightforward. Applied for a remote position.",1,0,0,interview,A
+"From my side, the salary discussion was not clear. That is my experience.",0,1,0,offer,A
+"Overall, the recruiter was quick and transparent. This was for a junior role.",1,0,0,recruiter,A
+"In my experience, although the interview was smooth and well organised, the response time was poorly structured. Just sharing for other applicants.",0,0,1,communication,A
+I have to say the contract negotiation was confusing and unfair. Applied last spring.,0,0,0,offer,A
+"Overall, although the talent acquisition team was clear and fair, the onboarding was poorly structured. Applied for a remote position.",0,0,1,offer,A
+"I have to say although the application portal was handled with real care, the online assessment was chaotic and badly organised. Applied for a remote position.",0,0,1,assessment,A
+The personality test was easy and straightforward. That is my experience.,1,0,0,assessment,A
+"Overall, although the communication made me feel ignored, the personality test was quick and transparent. Hope this is useful.",1,0,1,assessment,A
+The HR contact was quick and transparent. Applied for a remote position.,1,0,0,recruiter,A
+The updates during the process did not waste my time. That is my experience.,1,1,0,communication,A
+"In my experience, the interview was efficient and kind. This was for a junior role.",1,0,0,interview,A
+I have to say the communication was quick and transparent.,1,0,0,communication,A
+"To be fair, the recruiter was handled with zero attention to detail. Hope this is useful.",0,0,0,recruiter,A
+"In my experience, although the onboarding was a huge disappointment, the coding test was genuinely enjoyable. That is my experience.",1,0,1,assessment,B
+"Honestly, the rejection call was smooth and well organised. Hope this is useful.",1,0,0,offer,A
+"Overall, my first call with the recruiter did not feel like an interrogation. Applied for a remote position.",1,1,0,recruiter,A
+"Honestly, the communication was rude and dismissive, but the online application gave me a great impression of the company. Applied last spring.",1,0,1,application,B
+"To be fair, the personality test was rude and dismissive. Hope this is useful.",0,0,0,assessment,B
+"Overall, although the rejection call was very well structured, the HR contact was slow and disorganised. Just sharing for other applicants.",0,0,1,recruiter,A
+"In my experience, the onboarding exceeded my expectations.",1,0,0,offer,B
+"Honestly, the personality test was easy and straightforward. Applied last spring.",1,0,0,assessment,A
+"To be fair, the onboarding felt warm and encouraging.",1,0,0,offer,B
+"Overall, the application form was respectful of my time. Applied last spring.",1,0,0,application,A
+I have to say the final round was clear and fair. Applied last spring.,1,0,0,interview,A
+I have to say the salary discussion was slow and disorganised. Applied for a remote position.,0,0,0,offer,A
+"In my experience, the contract negotiation was efficient and kind. Hope this is useful.",1,0,0,offer,A
+I have to say the online application had nothing to do with the actual job. Applied for a remote position.,0,0,0,application,A
+I have to say the talent acquisition team had nothing to do with the actual job.,0,0,0,recruiter,A
+"Honestly, although applying through the website was a huge disappointment, applying through the website gave me a great impression of the company. Applied for a remote position.",1,0,1,application,B
+"In my experience, the talent acquisition team was not what was promised. Applied last spring.",0,1,0,recruiter,A
+I have to say the recruiter was not stressful at all. Applied last spring.,1,1,0,recruiter,B
+Applying through the website never felt rushed. Applied for a remote position.,1,1,0,application,B
+"From my side, the online application was not unpleasant. Hope this is useful.",1,1,0,application,A
+"From my side, the rejection call was handled with zero attention to detail. This was for a junior role.",0,0,0,offer,A
+"In my experience, the updates during the process felt warm and encouraging. That is my experience.",1,0,0,communication,B
+"In my experience, the case study task wasted a lot of my time. Applied for a remote position.",0,0,0,assessment,A
+"Honestly, applying through the website was genuinely enjoyable. Hope this is useful.",1,0,0,application,B
+"To be fair, the coding test was genuinely enjoyable.",1,0,0,assessment,B
+"To be fair, the salary discussion was poorly structured. Applied for a remote position.",0,0,0,offer,A
+"Overall, the application form felt cold and arrogant. Hope this is useful.",0,0,0,application,B
+"From my side, although the updates during the process was chaotic and badly organised, the take-home assignment made me feel welcome.",1,0,1,assessment,A
+"I have to say the offer stage was respectful of my time, but the technical interview was extremely slow. Applied last spring.",0,0,1,interview,A
+"Honestly, the final round was frustrating from start to finish. This was for a junior role.",0,0,0,interview,B
+"From my side, the technical interview was a huge disappointment. Just sharing for other applicants.",0,0,0,interview,B
+"In my experience, the follow-up emails exceeded my expectations. This was for a junior role.",1,0,0,communication,B
+"To be fair, the online assessment was efficient and kind. Applied for a remote position.",1,0,0,assessment,A
+Uploading my CV was handled with zero attention to detail.,0,0,0,application,A
+"In my experience, the online application was organised with great attention to detail.",1,0,0,application,A
+"In my experience, the updates during the process was friendly and professional. That is my experience.",1,0,0,communication,B
+"From my side, the online application was quick and transparent. That is my experience.",1,0,0,application,A
+The communication had nothing to do with the actual job. Applied last spring.,0,0,0,communication,A
+"Overall, the take-home assignment had no unnecessary steps. Hope this is useful.",1,1,0,assessment,A
+The application form was clear and fair. Hope this is useful.,1,0,0,application,A
+"To be fair, the interview was genuinely enjoyable. This was for a junior role.",1,0,0,interview,B
+"From my side, the application form did not waste my time. That is my experience.",1,1,0,application,A
+"To be fair, the take-home assignment left a bad impression of the company. That is my experience.",0,0,0,assessment,B
+"Overall, the communication was efficient and kind.",1,0,0,communication,A
+"Honestly, the personality test did not feel like an interrogation. Just sharing for other applicants.",1,1,0,assessment,A
+"From my side, the recruiter who reached out to me had no unnecessary steps.",1,1,0,recruiter,A
+The online assessment was confusing and unfair.,0,0,0,assessment,A
+"Honestly, the onboarding was efficient and kind. Applied for a remote position.",1,0,0,offer,A
+I have to say the communication was not as hard as I feared. Applied for a remote position.,1,1,0,communication,A
+"From my side, the case study task made me feel welcome. Hope this is useful.",1,0,0,assessment,A
+"In my experience, the video interview had nothing to do with the actual job. That is my experience.",0,0,0,interview,A
+"In my experience, the personality test was confusing and unfair, but the talent acquisition team was handled with real care. Applied for a remote position.",1,0,1,recruiter,A
+"In my experience, uploading my CV was frustrating from start to finish. Applied for a remote position.",0,0,0,application,B
+"Overall, applying through the website was poorly structured. Hope this is useful.",0,0,0,application,A
+"Overall, the online application had nothing to do with the actual job, but the interviewers felt fair and relevant to the job. This was for a junior role.",1,0,1,interview,A
+"I have to say although the application form exceeded my expectations, the rejection call was frustrating from start to finish. Applied for a remote position.",0,0,1,offer,B
+"In my experience, the updates during the process never felt rushed. Hope this is useful.",1,1,0,communication,B
+"The updates during the process wasted a lot of my time, but the take-home assignment was clear and fair.",1,0,1,assessment,A
+"Overall, the case study task was respectful of my time. Hope this is useful.",1,0,0,assessment,A
+I never got a reply after the communication. Applied last spring.,0,1,0,communication,A
+"Although the scheduling was messy and stressful, the talent acquisition team was very well structured. That is my experience.",1,0,1,recruiter,A
+"In my experience, the salary discussion was slow and disorganised. Hope this is useful.",0,0,0,offer,A
+"From my side, the online application was smooth and well organised.",1,0,0,application,A
+I have to say the case study task was messy and stressful. That is my experience.,0,0,0,assessment,A
+"To be fair, the scheduling was organised with great attention to detail.",1,0,0,communication,A
+"In my experience, the case study task was very well structured. Applied last spring.",1,0,0,assessment,A
+"Honestly, the recruiter who reached out to me felt cold and arrogant.",0,0,0,recruiter,B
+"Honestly, the coding test was genuinely enjoyable.",1,0,0,assessment,B
+The panel interview was respectful of my time.,1,0,0,interview,A
+My first call with the recruiter was respectful of my time. This was for a junior role.,1,0,0,recruiter,A
+"In my experience, the case study task was very well structured. Just sharing for other applicants.",1,0,0,assessment,A
+"Overall, the final round gave me a great impression of the company. That is my experience.",1,0,0,interview,B
+The recruiter was complicated and buggy. Applied for a remote position.,0,0,0,recruiter,A
+"From my side, the follow-up emails felt cold and arrogant. Applied last spring.",0,0,0,communication,B
+"In my experience, the salary discussion was respectful of my time. This was for a junior role.",1,0,0,offer,A
