@@ -1,6 +1,18 @@
+# Python virtual environment and caches
 .venv/
 __pycache__/
+*.pyc
+
+# Kaggle dataset: not redistributed, download it (see README)
 data/raw/Resume.csv
+
+# Generated files: recreated by `python src/run_all.py`
 data/processed/
 models/
-*.pyc
+
+# Submission archives and editor/OS clutter
+*.zip
+.vscode/
+.ipynb_checkpoints/
+Thumbs.db
+desktop.ini
