@@ -89,9 +89,3 @@ E-mail addresses, URLs and phone numbers are removed from all CVs before process
 (`prep.py`). The dataset already replaces employer names and locations with placeholders.
 The CV category is used only as a proxy label for evaluation and is never used to score a
 candidate. Ranking scores support, not replace, a human recruiter's decision.
-
-## 7. Use of AI tools
-
-[Write your own statement here, e.g. which parts were written or drafted with AI assistance
-(code, job descriptions, skill-pair suggestions, feedback-sentence building blocks), and that
-you checked, ran and understood every part.]
